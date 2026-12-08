@@ -145,6 +145,44 @@ mapping: dict[str, TuyaBLECategorySensorMapping] = {
             ]
         }
     ),
+    "ldcg": TuyaBLECategorySensorMapping(
+        products={
+            "n2htyn5w": [  # Detector
+                TuyaBLEBatteryMapping(
+                    dp_id=4,
+                    description=SensorEntityDescription(
+                        key="battery",
+                        device_class=SensorDeviceClass.BATTERY,
+                        native_unit_of_measurement=PERCENTAGE,
+                        state_class=SensorStateClass.MEASUREMENT,
+                    ),
+                ),
+                TuyaBLETemperatureMapping(
+                    dp_id=6,
+                    coefficient=10,
+                    ),
+                TuyaBLESensorMapping(
+                    dp_id=7,
+                    coefficient=10,
+                    description=SensorEntityDescription(
+                        key="humidity",
+                        device_class=SensorDeviceClass.HUMIDITY,
+                        native_unit_of_measurement=PERCENTAGE,
+                        state_class=SensorStateClass.MEASUREMENT,
+                    ),
+                ),
+                TuyaBLESensorMapping(
+                    dp_id=2,
+                    description=SensorEntityDescription(
+                        key="illuminance",
+                        device_class=SensorDeviceClass.ILLUMINANCE,
+                        native_unit_of_measurement="lx",
+                        state_class=SensorStateClass.MEASUREMENT,
+                    ),
+                ),
+            ]
+        }
+    ),
     "ms": TuyaBLECategorySensorMapping(
         products={
             **dict.fromkeys(
