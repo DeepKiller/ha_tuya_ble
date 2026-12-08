@@ -61,6 +61,9 @@ Bluetooth range, and review the Home Assistant logs for the device's address.
 * Temperature and humidity sensors (category_id 'zwjcy')
   + Smartlife Plant Sensor SGS01 (product_id 'gvygg3m8').
 
+* Light-Sensing Temperature and Humidity (category_id 'ldcg')
+  + ZC-ZK Light-Sensing Temperature and Humidity Bluetooth (product_id 'n2htyn5w').
+
 * CO2 sensors (category_id 'co2bj')
   + CO2 Detector (product_id '59s19z5m').
 
