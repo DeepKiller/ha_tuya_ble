@@ -417,6 +417,13 @@ devices_database: dict[str, TuyaBLECategoryInfo] = {
             ),
         },
     ),
+    "ldcg": TuyaBLECategoryInfo(
+        products={
+            "n2htyn5w": TuyaBLEProductInfo(  # device product_id
+                name="ZC-ZK Light-Sensing Temperature and Humidity Bluetooth",
+            ),
+        },
+    ),
     "ms": TuyaBLECategoryInfo(
         products={
             **dict.fromkeys(
